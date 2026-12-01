@@ -45,6 +45,7 @@ export default defineConfig({
             items: [
               { text: "Gemini 官方API", link: "gemini" },
               { text: "Gemini 官网逆向", link: "gemini_official" },
+              { text: "Gemini 客户端逆向", link: "gemini_app" },
               { text: "Flow 官网逆向", link: "flow" },
               { text: "Antigravity 客户端逆向", link: "antigravity" },
               { text: "Gemini AIStudio 官网逆向", link: "gemini_aistudio" },
