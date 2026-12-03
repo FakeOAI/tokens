@@ -35,6 +35,7 @@ export default defineConfig({
           {
             text: "Anthropic",
             items: [
+              { text: "Claude 官网逆向", link: "claude" },
               { text: "Claude Code 终端逆向", link: "claude_api" },
             ],
           },
