@@ -35,15 +35,12 @@ export default defineConfig({
           {
             text: "Anthropic",
             items: [
-              { text: "Claude 官网逆向", link: "claude" },
               { text: "Claude Code 终端逆向", link: "claude_api" },
-              { text: "Claude Aws 官方API", link: "claude_aws" },
             ],
           },
           {
             text: "Google",
             items: [
-              { text: "Gemini 官方API", link: "gemini" },
               { text: "Gemini 官网逆向", link: "gemini_official" },
               { text: "Gemini 客户端逆向", link: "gemini_app" },
               { text: "Flow 官网逆向", link: "flow" },
@@ -60,7 +57,6 @@ export default defineConfig({
           },
           { text: "Cursor 客户端逆向", link: "cursor" },
           { text: "Kiro 客户端逆向", link: "kiro" },
-          { text: "Copilot 客户端逆向", link: "copilot" },
           { text: "Windsurf 客户端逆向", link: "windsurf" },
           { text: "Adobe 官网逆向", link: "adobe" },
         ],
