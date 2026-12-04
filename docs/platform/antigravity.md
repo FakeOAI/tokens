@@ -37,13 +37,6 @@
 | `thinking`                | 开启思考模式   | `gemini-2.5-flash`、`gemini-2.5-pro`、<br>`claude-sonnet-4-6`、`claude-opus-4-6`                         |
 | `low` / `medium` / `high` | 开启思考模式   | `gemini-3.1-pro`、`gemini-3.5-flash`、<br>`gemini-3.6-flash`、`gemini-3.7-flash`、<br>`gemini-3.8-flash` |
 
-## 额外参数说明
-
-| 参数           | 描述                                              | 取值范围/选项      | 默认值 |
-| -------------- | ------------------------------------------------- | ------------------ | ------ |
-| `aspect_ratio` | 指定图片比例，仅对话和图片接口的 image 模型支持   | 任意比例           | `1:1`  |
-| `resolution`   | 指定图片分辨率，仅对话和图片接口的 image 模型支持 | `1K` / `2K` / `4K` | `1K`   |
-
 ## 接口支持概览
 
 | 端点接口                                                               | 支持情况 | 函数调用 |                           备注                           |

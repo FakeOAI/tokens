@@ -47,33 +47,3 @@
 | [`V1Images`](/others/api-reference.md#v1images) 接口                   |    ✅    |    ❌    | [额外收费](/others/platform-pricing.md#附加功能收费标准) |
 | [`V1Videos`](/others/api-reference.md#v1videos) 接口                   |    ❌    |    ❌    |                            -                             |
 | [`V1AlphaSearch`](/others/api-reference.md#v1alphasearch) 接口         |    ✅    |    ❌    |                            -                             |
-
-## `gpt-image-2` 模型额外参数
-
-> 具体官方参数请查看：`https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options`
-
-::: code-group
-
-```bash [生成2K图片]
-curl -X POST 'http://localhost/{platform}/v1/images/generations' \
---header 'Content-Type: application/json' \
---header 'Authorization: Bearer <你的许可证>' \
---data-raw '{
-    "size": "2048x2048",
-    "prompt": "画小猫",
-    "model": "gpt-image-2"
-}'
-```
-
-```bash [生成4K图片]
-curl -X POST 'http://localhost/{platform}/v1/images/generations' \
---header 'Content-Type: application/json' \
---header 'Authorization: Bearer <你的许可证>' \
---data-raw '{
-    "size": "3840x2160",
-    "prompt": "画小猫",
-    "model": "gpt-image-2"
-}'
-```
-
-:::
