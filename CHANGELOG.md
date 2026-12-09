@@ -1,3 +1,9 @@
+## [4.13.2] - 2026-12-09
+
+### Added
+
+- Gemini AIStudio平台新增【gemini-nano-banana-3】模型
+
 ## [4.13.1] - 2026-12-07
 
 ### Added
