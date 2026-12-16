@@ -107,7 +107,13 @@ Anthropic 平台有 `Claude官网`、`Claude Code`两个平台，都需要打开
 > 1. 全程加号必须在谷歌的**无痕浏览器**中进行，请确保在插件详情中打开【在无痕模式下启用】选项
 > 2. 需要关闭设备绑定会话凭证，才能获取长效Cookie，[如何关闭?](/others/extract-token#如何获取谷歌长效cookie)
 
-在 [Gemini 官网](https://gemini.google.com/) 控制台，在 `Cookie` 中找到 `__Secure-1PSID` 这个Cookie
+在 [Gemini 官网](https://gemini.google.com/) 控制台，在 `Cookie` 中找到如下，使用 `::` 拼接成一个字符串
+
+- `__Secure-1PSID`
+- `SID`
+- `OSID`
+
+加号格式为：`__Secure-1PSID::SID::OSID`
 
 ### Flow
 
