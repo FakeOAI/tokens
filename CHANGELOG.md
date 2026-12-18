@@ -1,3 +1,9 @@
+## [4.13.9] - 2026-12-19
+
+### Fixed
+
+- 修复Gemini AIStudio平台添加新号报错【The caller does not have permission】的问题
+
 ## [4.13.8] - 2026-12-18
 
 ### Fixed
