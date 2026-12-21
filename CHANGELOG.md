@@ -1,3 +1,9 @@
+## [4.13.11] - 2026-12-21
+
+### Added
+
+- Gemini AIStudio平台对话请求过程中报错【The caller does not have permission】时自动刷新token状态
+
 ## [4.13.10] - 2026-12-19
 
 ### Added
