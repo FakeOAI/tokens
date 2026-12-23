@@ -1,3 +1,9 @@
+## [4.13.12] - 2026-12-23
+
+### Added
+
+- Anthropic平台支持【claude-sonnet-5-6】、【claude-opus-5-6】模型
+
 ## [4.13.11] - 2026-12-21
 
 ### Added
